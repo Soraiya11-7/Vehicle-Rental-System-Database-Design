@@ -5,7 +5,7 @@
 SELECT 
     b.booking_id,
     u.name AS customer_name,
-    v.name,
+    v.name AS vehicle_name,
     b.start_date,
     b.end_date,
     b.status
@@ -57,7 +57,7 @@ WHERE type = 'car' AND status = 'available';
 -- Find the total number of bookings for each vehicle and display only those vehicles that have more than 2 bookings.
 
 SELECT 
-    v.name,
+    v.name AS vehicle_name,
     COUNT(b.booking_id) AS total_bookings
 FROM vehicles v
 LEFT JOIN bookings b ON v.vehicle_id = b.vehicle_id

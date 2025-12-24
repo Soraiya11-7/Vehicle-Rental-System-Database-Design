@@ -338,6 +338,7 @@ HAVING COUNT(*) > 5;          -- Filters groups after grouping
 ```
 
 Proper use ensures accurate data filtering at correct stages of query execution.
+--- 
 
 ### **Question 3: What is a primary key and what are its characteristics?**
 
